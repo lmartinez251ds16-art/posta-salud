@@ -37,7 +37,8 @@
                         
                         @endif
 
-                    <li><a href="#">Citas</a></li>
+                    <li><a href="{{ route('citas.index') }}">Citas</a></li>
+
                     <li><a href="#">Atenciones</a></li>
                 </ul>
                 <ul>
